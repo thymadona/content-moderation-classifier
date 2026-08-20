@@ -26,6 +26,8 @@ honest limitations) rather than a toy demo.
   traces back to specific words and their learned weights, no black box to explain away. For a moderation tool,
   being able to say *why* something was flagged matters as much as the flag itself.
 
+![Label distribution](label_distribution.png)
+
 ## Results (held-out 20% test set)
 
 | Category       | Precision | Recall | F1    | ROC-AUC |
@@ -42,6 +44,8 @@ Precision at the default 0.5 threshold is noticeably lower on the rarest categor
 `severe_toxic`): with so few positive examples, the balanced class weighting trades precision for recall, the
 model would rather over-flag than miss a rare case. In a real deployment this is exactly what per-category
 threshold tuning is for (see Next Steps).
+
+![Precision, recall, F1 by category](metrics_by_label.png)
 
 ## Interpretability
 
