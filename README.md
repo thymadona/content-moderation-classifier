@@ -1,5 +1,7 @@
 # Content Moderation Text Classifier
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1RqsQ80HOLKNvyF3tv03z0TM8pNlOcGJx#scrollTo=c8fa8281)
+
 A small, explainable text classifier that scores a piece of text against six content-moderation categories:
 **toxic, severe toxic, obscene, threat, insult, identity-based hate.**
 
